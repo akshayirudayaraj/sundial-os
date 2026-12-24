@@ -8,8 +8,6 @@ The system also runs in QEMU.
 
 ![The Sundial OS desktop](docs/desktop.png)
 
-[Demo video](https://drive.google.com/file/d/1HI4ZUxqYmzfhbjlCVECcf3N04QsvHGDv/view?usp=sharing)
-
 I wrote Sundial OS in [CSCI 1670/2670 (Operating Systems)](https://csci1670.github.io/) at Brown University.
 The course staff wrote part of the code (refer to [Credits](#credits)).
 
