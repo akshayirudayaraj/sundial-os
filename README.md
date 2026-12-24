@@ -2,7 +2,7 @@
 
 Sundial OS is a small operating system for the Raspberry Pi 3 (AArch64).
 It has a kernel, a window system, a shell, and a set of user programs.
-One of the programs is a transformer inference engine I wrote that writes short stories!
+One of the programs is [Nodus](https://github.com/akshayirudayaraj/nodus), a transformer inference engine I wrote that writes short stories!
 
 The system also runs in QEMU.
 
@@ -47,14 +47,14 @@ User programs:
 Inference engine:
 
 - `llama` runs the `stories15M` model (Llama 2 architecture, 15 million parameters) as a user program
-- the engine is in a different repository, which is a git submodule in `engine/`
+- the engine is [Nodus](https://github.com/akshayirudayaraj/nodus), which is a git submodule in `engine/`
 - the firmware or QEMU puts the model image in memory, and the `model_map` system call maps it read-only into the program
 - `llamabench` measures the speed of the engine
 - on a Raspberry Pi 3B+, `llama` writes 100 tokens in approximately 14 seconds
 
 ## Get the code
 
-The inference engine is a git submodule. Clone the repository with its submodule:
+Nodus, the inference engine, is a git submodule. Clone the repository with its submodule:
 
     git clone --recurse-submodules https://github.com/akshayirudayaraj/sundial-os.git
 
@@ -140,7 +140,7 @@ You need a Raspberry Pi 3B or 3B+, a microSD card, and a USB serial adapter (3.3
     user/             the user programs
     user/lib/         the user library
     user/llama/       main() of llama and llamabench
-    engine/           the inference engine (git submodule)
+    engine/           Nodus, the inference engine (git submodule)
     tools/            the script that makes model.bin
     docs/             the screenshot, config.txt for the Pi, and memory layout diagrams
 
