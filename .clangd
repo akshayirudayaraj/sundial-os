@@ -1,0 +1,7 @@
+CompileFlags:
+  Add: ["-std=c2x", "-Ikernel", "-Wno-incompatible-function-pointer-types"]
+---
+If:
+  PathMatch: user/.*
+CompileFlags:
+  Add: ["-Iuser", "-Iuser/lib", "-ffreestanding"]

@@ -1,0 +1,26 @@
+*.img
+*.o
+*.elf
+*.d
+
+*~
+\#*#
+.\#*
+
+.DS_Store
+
+compile_commands.json
+*.bin
+
+procs.gdb
+
+# Record the build flags (see BUILDSTAMP and LLAMA_STAMP in the Makefile)
+.buildflags
+.llamaflags
+
+# Build output
+obj/
+.deps/
+
+# The model image (make model.bin)
+model.bin
